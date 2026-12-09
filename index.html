@@ -1,79 +1,62 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Web Audio &amp; Video Workshop</title>
-  <style>
-    body {
-      background-color: #b4dbfb;
-      font-family: system-ui, -apple-system, sans-serif;
-      max-width: 720px;
-      margin: 2rem auto;
-      padding: 0 1rem;
-      line-height: 1.6;
-      color: #1a1a1a;
-    }
-    section {
-      margin-bottom: 2.5rem;
-      padding: 1.25rem;
-      border: 1px solid #ddd;
-      border-radius: 8px;
-    }
-    video, audio {
-      width: 100%;
-      max-width: 640px;
-      display: block;
-      margin: 1rem 0;
-    }
-    .credit {
-      font-size: 0.9rem;
-      color: #555;
-    }
-  </style>
-</head>
-<body>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ethan Matthew Basco Yap</title>
+    <link rel="stylesheet" href="css/styling/style.css">
+    <style>
+      body {
+        background-color: rgb(200, 198, 192);
+      }
 
-  <header>
-    <h1>HTML5 Audio &amp; Video Workshop</h1>
-    <p>Practice compressing local video with HandBrake and embedding native web media.</p>
-  </header>
+      h1 {
+        text-align: center;
+        font-family: 'Ndot57', sans-serif;
+      }
+    </style>
+  </head>
+  <body>
+    <svg class="logo" viewBox="0 0 244 254">
+      <title>Logo of Ethan Yap</title>
+      
+      <circle id="circle" cx="122" cy="122" r="100"/>
+      
+      <g class="rectangle">
+        <rect x="69" y="55" width="106" height="15"/>
+        <rect x="59" y="66" width="15" height="106"/>
+        <rect x="169" y="66" width="15" height="106"/>
+        <rect x="83" y="96" width="15" height="106"/>
+        <rect x="143" y="96" width="15" height="106"/>
+      </g>
+  
+      <path class="Y" d="M 180 100 L 240 160 L 240 260 L 240 160 L 300 100" transform="translate(-118 -38)"/>
+      
+      <text class="initials" x="122" y="122">EY</text>
+    </svg>
 
-  <main>
-    <!-- VIDEO SECTION -->
-    <section>
-      <h2>1. Compressed Phone Video</h2>
-      <p>Replace the placeholder below with your HandBrake-compressed MP4 file.</p>
-      <video width="640" controls preload="metadata">
-        <source src="videoplayback.mp4" type="video/mp4">
-        Your browser does not support HTML5 video
-      </video>
+    <header>
+      <h1 style="color: rgb(0, 0, 0);">Introduction to Web Design</h1>
+    </header>
 
-      <!-- TODO 1: Add a <video> element with width="640", controls, and preload="metadata" -->
-      <!-- Inside <video>, add a <source> tag pointing to "video/my-video.mp4" with type="video/mp4" -->
-      <!-- TODO 2: Inside <video> (after <source>), add fallback text like: "Your browser does not support HTML5 video." -->
+    <h2 id="dynamicText">
+      Ethan Matthew Basco Yap
+    </h2>
 
+    <main class="menu">
+      <p style="font-size: 20px;">Hi, I'm Ethan Yap. I'm a junior from NYU Shanghai studying away here in New York for the semester. I'm majoring in Interactive Media Business, and in my spare time, I enjoy playing video games, exploring new technologies, carspotting and building model kits.</p>
+      <ul>
+        <li><a href="me/Pages/index.html">HTML</a></li>
+        <li><a href="css/Pages/index.html">CSS</a></li>
+        <li><a href="images/index.html">Raster Graphics</a></li>
+        <li><a href="SVG/svg.html">Vector Graphics</a></li>
+        <li><a href="website-layout/index.html">Website Layout</a></li>
+        <li><a href="website-layout1/index.html">Responsive Design</a></li>
+        <li><a href="website-layout2/index.html">JavaScript</a></li>
+        <li>Final Project</li>
+      </ul>
+    </main>
 
-    </section>
-
-    <!-- AUDIO SECTION -->
-    <section>
-      <h2>2. Freesound Audio Clip</h2>
-      <p>Embed the sound file you downloaded from Freesound.org and credit the creator.</p>
-      <audio controls preload="metadata">
-        <source src="lasergun.wav" type="audio/wav">
-        
-      </audio>
-      <!-- TODO 3: Add an <audio> element with controls and preload="metadata" -->
-      <!-- Inside <audio>, add a <source> tag pointing to "audio/my-audio.mp3" with type="audio/mpeg" (or type="audio/wav" if using a .wav file) -->
-
-
-      <!-- TODO 4: Update the attribution below with the sound title, Freesound username, and license -->
-      <p class="credit">
-        Sound: "[laser gun 3]" by [saangosu] via Freesound.org (License: [e.g., CC BY 4.0 / CC0])
-      </p>
-    </section>
-  </main>
-
-</body>
+    <script src="JavaScript/script.js"></script>
+  </body>
 </html>
